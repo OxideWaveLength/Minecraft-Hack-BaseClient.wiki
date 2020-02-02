@@ -1,4 +1,3 @@
-# TabGui
 Hi, I wanted to talk to you about one of the aspects I like most about the base client; the Tab GUI!
 
 ## Controls
