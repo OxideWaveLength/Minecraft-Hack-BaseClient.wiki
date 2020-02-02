@@ -1,0 +1,80 @@
+# Introduction
+We are now ready to listen for events in a custom class! This means that you can listen for any event, from any class, and here is how!
+
+_Notes: In this guide we expect you haven't renamed any package/class in the project. If you did, just follow along with the names you now have (BaseClient is the Main client's class). Also, to have an example on how the event listeners work in action, you can check out any of the following classes: [CommandManager](https://github.com/OxideWaveLength/Minecraft-Hack-BaseClient/blob/master/minecraft/me/wavelength/baseclient/command/CommandManager.java) (with its [Command](https://github.com/OxideWaveLength/Minecraft-Hack-BaseClient/blob/master/minecraft/me/wavelength/baseclient/command/Command.java) class) and [ModuleManager](https://github.com/OxideWaveLength/Minecraft-Hack-BaseClient/blob/master/minecraft/me/wavelength/baseclient/module/ModuleManager.java) (with its [Module](https://github.com/OxideWaveLength/Minecraft-Hack-BaseClient/blob/master/minecraft/me/wavelength/baseclient/module/Module.java) class)_
+
+### Index
+1. [Events list](https://github.com/OxideWaveLength/Minecraft-Hack-BaseClient/wiki/EventManager#event-list)
+2. [Create an event listener](https://github.com/OxideWaveLength/Minecraft-Hack-BaseClient/wiki/EventManager#create-an-event-listener)
+   - [Register a listener](https://github.com/OxideWaveLength/Minecraft-Hack-BaseClient/wiki/EventManager#register-a-listener)
+   - [Unregister a listener](https://github.com/OxideWaveLength/Minecraft-Hack-BaseClient/wiki/EventManager#unrregister-a-listener)
+
+## Event list
+|       Event Name       |     Parameters     |  Cancellable  | Progress | Working |
+| ---------------------- | ------------------ | :-----------: | :------: | :-----: |
+| `KeyPressedEvent`      | `int key`          | yes           | 100%     | yes     |
+| `MessageReceivedEvent` | `String message`   | yes           | 100%     | yes     |
+| `MessageSentEvent`     | `String message`   | yes           | 100%     | yes     |
+| `MouseClickEvent`      | `int button`       | not yet       | 97%      | yes     |
+| `MouseScrollEvent`     | `int button`       | yes           | 100%     | yes     |
+| `PacketReceivedEvent`  | `Packet packet`    | yes           | 0%       | no      |
+| `PreMotionEvent`       | `double x`, `double y`, `double z`, `float yaw`, `float pitch`, `boolean ground` | no           | 100%       | yes      |
+| `PostMotionEvent`      | _None_             | no            | 100%     | yes     |
+| `Render2DEvent`        | `int width`, `int height` | no            | 100%     | yes     |
+| `Render3DEvent`        | `float partialTicks`      | no            | 100%     | yes     |
+| `UpdateEvent`          | _None_             | no            | 100%     | yes     |
+
+
+## Create an event listener
+Any class can become an event listener, you just need to `extend` the class `EventListener`!
+For example, the "Module" class is an EventListener, because the module needs to listen for the updateEvent, same for the ModuleManager, since it to listen for the key presses!
+
+### How can we do that though?
+First things first, we need to create a class, give it whatever name you want. After that is done, open the class, and right after the class name, before the open bracket, type `extends EventListener`, making sure to `import me.wavelength.baseclient.event.EventListener` just like so:
+
+```
+package me.wavelength.baseclient.example
+
+import me.wavelength.baseclient.event.EventListener;
+
+public class ExampleClass extends EventListener {
+
+}
+```
+
+And now you can start listening for events! How can we do that though?
+
+Every event has their method, every method starts with `on`, that means that if you get into the class, and type "on", then press _Ctrl+Space (this works only on Eclipse as far as I know)_, every method that starts with "on" will appear and can be generated, so you just need to scroll with your arrow keys and press enter on the one you want (or double click on it). Of course you could type "onMessage" and press _Ctrl+Space_ to get the same menu appear with only the Messages events.
+
+Here is an example:
+
+```
+package me.wavelength.baseclient.example
+
+import me.wavelength.baseclient.event.EventListener;
+
+public class ExampleClass extends EventListener {
+
+	on // Once _Ctrl+Space_ is pressed _(At least on Eclipse)_ a window will appear
+
+}
+```
+And this is what it will look like:
+
+![](https://image.prntscr.com/image/0d2i_4-hQCyA2d39VPWBhA.png)
+
+Now we're ready to...
+
+### Register a listener!
+Our event listener will not work yet, we need to register it first.
+
+Once an event listener is registered, it will continuously listen, all the time, until you finally unregister it
+
+To register an event listener, we use this code: `BaseClient.instance.getEventManager().registerEvent(new ExampleClass());`, where `BaseClient` is the client's main class, and `ExampleClass` is your event listener class.
+
+You can register the event when the client starts, or when a module is activated, you can register it at any given time.
+
+### Unregister a listener
+Let's say that we registered a listener, but now we don't need it anymore, maybe we rendered something on the screen for 5 seconds, but now we are done; we could of course just not render anything anymore, but it's preferred to unregister the listeners once not needed (since the event listeners work with a for-loop of every registered listener, when reaching a certain amount if listeners registered it will start to lag).
+
+So, how do we unregister a listener? It's pretty easy, type `BaseClient.instance.getEventManager().unregisterEvent(instance);` in any part of the code, where `BaseClient` is the client's main class, and `instance` is the listener's instance (that will be changed into listener's class soon)
