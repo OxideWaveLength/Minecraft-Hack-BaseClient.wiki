@@ -7,7 +7,7 @@ The Modules ArrayList has been recently restyled; the old rainbow look is going 
 
 Here is a screenshot of how it currently looks like:
 
-![](https://image.prntscr.com/image/qR7Mo1PHQY_vyMY4-_Loag.png)
+![](https://image.prntscr.com/image/ZQ76opJvQJKp-fWNTIg8cQ.png)
 
 Every line is a different module, and will be displayed in this format: `module name` - `anticheat` (if anticheat is Vanilla then there will be only the module name).
 
