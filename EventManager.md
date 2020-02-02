@@ -70,11 +70,12 @@ Our event listener will not work yet, we need to register it first.
 
 Once an event listener is registered, it will continuously listen, all the time, until you finally unregister it
 
-To register an event listener, we use this code: `BaseClient.instance.getEventManager().registerEvent(new ExampleClass());`, where `BaseClient` is the client's main class, and `ExampleClass` is your event listener class.
+To register an event listener, we use this code: `BaseClient.instance.getEventManager().registerListener(new ExampleClass());`, where `BaseClient` is the client's main class, and `ExampleClass` is your event listener class.
 
 You can register the event when the client starts, or when a module is activated, you can register it at any given time.
 
 ### Unregister a listener
 Let's say that we registered a listener, but now we don't need it anymore, maybe we rendered something on the screen for 5 seconds, but now we are done; we could of course just not render anything anymore, but it's preferred to unregister the listeners once not needed (since the event listeners work with a for-loop of every registered listener, when reaching a certain amount if listeners registered it will start to lag).
 
-So, how do we unregister a listener? It's pretty easy, type `BaseClient.instance.getEventManager().unregisterEvent(instance);` in any part of the code, where `BaseClient` is the client's main class, and `instance` is the listener's instance (that will be changed into listener's class soon)
+So, how do we unregister a listener? It's pretty easy, type `BaseClient.instance.getEventManager().unregisterListener(listener);` in any part of the code, where `BaseClient` is the client's main class, and `listener` is the listener's instance.
+You can also use `BaseClient.instance.getEventManager().unregisterListener(class);`, where `BaseClient` is the client's main class, and `class` is the listener's class. (there are drawbacks in using this, if your code acts weird after making this change do NOT open an issue, revert the changes)
