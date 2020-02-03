@@ -12,4 +12,4 @@ You all know how the default Minecraft's hotbar look like, but here is still a s
 
 And here you can see the BaseClient's hotbar! The Minecraft's one is removed in favor of a new stylish and clean one
 
-![Custom hotbar](https://i.imgur.com/Z8TbQZY.png)
+![Custom hotbar](https://i.imgur.com/9S7G3Le.png)
