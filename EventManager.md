@@ -33,7 +33,7 @@ For example, the "Module" class is an EventListener, because the module needs to
 ### How can we do that though?
 First things first, we need to create a class, give it whatever name you want. After that is done, open the class, and right after the class name, before the open bracket, type `extends EventListener`, making sure to `import me.wavelength.baseclient.event.EventListener` just like so:
 
-```
+```java
 package me.wavelength.baseclient.example
 
 import me.wavelength.baseclient.event.EventListener;
@@ -49,7 +49,7 @@ Every event has their method, every method starts with `on`, that means that if 
 
 Here is an example:
 
-```
+```java
 package me.wavelength.baseclient.example
 
 import me.wavelength.baseclient.event.EventListener;
