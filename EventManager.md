@@ -15,10 +15,10 @@ _Notes: In this guide we expect you haven't renamed any package/class in the pro
 | `KeyPressedEvent`      | `int key`          | yes           | 100%     | yes     |
 | `MessageReceivedEvent` | `String message`   | yes           | 100%     | yes     |
 | `MessageSentEvent`     | `String message`   | yes           | 100%     | yes     |
-| `MouseClickEvent`      | `int button`       | not yet       | 99%      | yes     |
-| `MouseScrollEvent`     | `int button`       | yes           | 100%     | yes     |
-| `PacketReceivedEvent`  | `Packet packet`    | yes           | 100%     | yes      |
+| `PacketReceivedEvent`  | `Packet packet`    | yes           | 100%     | yes     |
 | `PacketSentEvent`      | `Packet packet`    | yes           | 100%     | yes     |
+| `MouseScrollEvent`     | `int button`       | yes           | 100%     | yes     |
+| `MouseClickEvent`      | `int button`       | no            | 100%     | yes     |
 | `PreMotionEvent`       | `double x`, `double y`, `double z`, `float yaw`, `float pitch`, `boolean ground` | no           | 100%       | yes      |
 | `PostMotionEvent`      | _None_             | no            | 100%     | yes     |
 | `Render2DEvent`        | `int width`, `int height` | no            | 100%     | yes     |
