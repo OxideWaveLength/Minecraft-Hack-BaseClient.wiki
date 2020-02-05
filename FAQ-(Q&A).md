@@ -28,4 +28,3 @@ Sure, you can of course contribute to the project by forking it and making a pul
 ------------
 
 If you feel like there are unanswered questions, feel free to open an issue pointing that out, or asking the question!
-#### If you feel like
