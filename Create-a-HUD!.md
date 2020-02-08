@@ -17,7 +17,7 @@ public void onRender2D(Render2DEvent event) {
 }
 ```
 
-Then to draw something on the screen, you can use the RenderUtils class, which contains methods to draw text, ItemStacks, rectangles and more.
+Then to draw something on the screen, you can use the RenderUtils class, which contains methods to draw text, [ItemStacks](https://github.com/OxideWaveLength/Minecraft-Hack-BaseClient/issues/28#issuecomment-583783674), rectangles and more.
 
 ### Create a HUD as a Module
 This is exactly like creating a HUD as an EventListener, that means that you only have to create a Module (which is like creating an EventListener, but extending Module instead) and then follow the steps above.
