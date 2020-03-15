@@ -10,23 +10,28 @@ _Notes: In this guide we expect you haven't renamed any package/class in the pro
    - [Unregister a listener](https://github.com/OxideWaveLength/Minecraft-Hack-BaseClient/wiki/EventManager#unrregister-a-listener)
 
 ## Event list
-|        Event Name       |                                    Parameters                                    |  Cancellable  | Progress | Working |
-| ----------------------- | -------------------------------------------------------------------------------- | :-----------: | :------: | :-----: |
-| `KeyPressedEvent`       | `int key`                                                                        | yes           | 100%     | yes     |
-| `MessageReceivedEvent`  | `String message`                                                                 | yes           | 100%     | yes     |
-| `MessageSentEvent`      | `String message`                                                                 | yes           | 100%     | yes     |
-| `PacketReceivedEvent`   | `Packet packet`                                                                  | yes           | 100%     | yes     |
-| `PacketSentEvent`       | `Packet packet`                                                                  | yes           | 100%     | yes     |
-| `MouseScrollEvent`      | `int button`                                                                     | yes           | 100%     | yes     |
-| `ServerConnectingEvent` | `String addr`, `int port`                                                        | yes           | 100%     | yes     |
-| `ServerJoinEvent`       |  `ServerData data`                                                               | no            | 100%     | yes     |
-| `ServerLeaveEvent`      | `ServeData data`, `String reason`, `IChatComponent message`                      | no            | 100%     | yes     |
-| `MouseClickEvent`       | `int button`                                                                     | no            | 100%     | yes     |
-| `PreMotionEvent`        | `double x`, `double y`, `double z`, `float yaw`, `float pitch`, `boolean ground` | no            | 100%     | yes     |
-| `PostMotionEvent`       | _None_                                                                           | no            | 100%     | yes     |
-| `Render2DEvent`         | `int width`, `int height`                                                        | no            | 100%     | yes     |
-| `Render3DEvent`         | `float partialTicks`                                                             | no            | 100%     | yes     |
-| `UpdateEvent`           | _None_                                                                           | no            | 100%     | yes     |
+|        Event Name             |                                    Parameters                                    |  Cancellable  | Progress | Working |
+| ----------------------------- | -------------------------------------------------------------------------------- | :-----------: | :------: | :-----: |
+| `KeyPressedEvent`             | `int key`                                                                        | yes           | 100%     | yes     |
+| `MessageReceivedEvent`        | `String message`                                                                 | yes           | 100%     | yes     |
+| `MessageSentEvent`            | `String message`                                                                 | yes           | 100%     | yes     |
+| `PacketReceivedEvent`         | `Packet packet`                                                                  | yes           | 100%     | yes     |
+| `PacketSentEvent`             | `Packet packet`                                                                  | yes           | 100%     | yes     |
+| `MouseScrollEvent`            | `int button`                                                                     | yes           | 100%     | yes     |
+| `ServerConnectingEvent`       | `String addr`, `int port`                                                        | yes           | 100%     | yes     |
+| `PlayerSpawnEvent`            | `EntityOtherPlayerMP`                                                            | yes           | 100%     | yes     |
+| `BlockSideRenderEvent`        | `Block`                                                                          | yes           | 100%     | yes     |
+| `RenderLivingLabelEvent`      | `Entity`, `String`                                                               | yes           | 100%     | yes     |
+| `CollideEvent`                | `Entity`, `AxisAlignedBB`, `Block`                                               | yes           | 100%     | yes     |
+| `BlockBrightnessRequestEvent` | `Block`                                                                          | no            | 100%     | yes     |
+| `ServerJoinEvent`             |  `ServerData data`                                                               | no            | 100%     | yes     |
+| `ServerLeaveEvent`            | `ServeData data`, `String reason`, `IChatComponent message`                      | no            | 100%     | yes     |
+| `MouseClickEvent`             | `int button`                                                                     | no            | 100%     | yes     |
+| `PreMotionEvent`              | `double x`, `double y`, `double z`, `float yaw`, `float pitch`, `boolean ground` | no            | 100%     | yes     |
+| `PostMotionEvent`             | _None_                                                                           | no            | 100%     | yes     |
+| `Render2DEvent`               | `int width`, `int height`                                                        | no            | 100%     | yes     |
+| `Render3DEvent`               | `float partialTicks`                                                             | no            | 100%     | yes     |
+| `UpdateEvent`                 | _None_                                                                           | no            | 100%     | yes     |
 
 ## Create an event listener
 Any class can become an event listener, you just need to `extend` the class `EventListener`!
