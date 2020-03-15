@@ -35,7 +35,7 @@ _Notes: In this guide we expect you haven't renamed any package/class in the pro
 
 ## Create an event listener
 Any class can become an event listener, you just need to `extend` the class `EventListener`!
-For example, the "Module" class is an EventListener, because the module needs to listen for the updateEvent, same for the ModuleManager, since it to listen for the key presses!
+For example, the "Module" class is an EventListener, because the module needs to listen for the updateEvent, same for the ModuleManager, since it has to listen for the key presses!
 
 ### How can we do that though?
 First things first, we need to create a class, give it whatever name you want. After that is done, open the class, and right after the class name, before the open bracket, type `extends EventListener`, making sure to `import me.wavelength.baseclient.event.EventListener` just like so:
@@ -63,7 +63,7 @@ import me.wavelength.baseclient.event.EventListener;
 
 public class ExampleClass extends EventListener {
 
-	on // Once _Ctrl+Space_ is pressed _(At least on Eclipse)_ a window will appear
+	on // Once Ctrl+Space is pressed (At least on Eclipse) a window will appear
 
 }
 ```
@@ -76,14 +76,14 @@ Now we're ready to...
 ### Register a listener!
 Our event listener will not work yet, we need to register it first.
 
-Once an event listener is registered, it will continuously listen, all the time, until you finally unregister it
+Once an event listener is registered, it will continuously listen, all the time, until it's finally unregistered.
 
 To register an event listener, we use this code: `BaseClient.instance.getEventManager().registerListener(new ExampleClass());`, where `BaseClient` is the client's main class, and `ExampleClass` is your event listener class.
 
 You can register the event when the client starts, or when a module is activated, you can register it at any given time.
 
 ### Unregister a listener
-Let's say that we registered a listener, but now we don't need it anymore, maybe we rendered something on the screen for 5 seconds, but now we are done; we could of course just not render anything anymore, but it's preferred to unregister the listeners once not needed (since the event listeners work with a for-loop of every registered listener, when reaching a certain amount if listeners registered it will start to lag).
+Let's say that we registered a listener, but that now we don't need it anymore, maybe we rendered something on the screen for 5 seconds, but now we are done; we could of course just not render anything anymore, but it's preferred to unregister the listeners once they are not needed anymore (since the event listeners work with a for-loop of every registered listener, when reaching a certain amount of registered listeners it might cause some lag).
 
-So, how do we unregister a listener? It's pretty easy, type `BaseClient.instance.getEventManager().unregisterListener(listener);` in any part of the code, where `BaseClient` is the client's main class, and `listener` is the listener's instance.
-You can also use `BaseClient.instance.getEventManager().unregisterListener(class);`, where `BaseClient` is the client's main class, and `class` is the listener's class. (there are drawbacks in using this, if your code acts weird after making this change do NOT open an issue, revert the changes)
+So, how do we unregister a listener? It's pretty easy, just type `BaseClient.instance.getEventManager().unregisterListener(listener);` in any part of the code, where `BaseClient` is the client's main class, and `listener` is the listener's instance.
+You can also use `BaseClient.instance.getEventManager().unregisterListener(class);`, where `BaseClient` is the client's main class, and `class` is the listener's class. (Keep in mind though that this will unregister _every_ listener of that class. That means that if you have a class for toasters (notifications drawn on-screen) and unregister it through the class all of the toasters are going to be unregistered. If your code acts weird after making this change do NOT open an issue, revert the changes)
