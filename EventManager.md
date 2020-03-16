@@ -20,7 +20,8 @@ _Notes: In this guide we expect you haven't renamed any package/class in the pro
 | `MouseScrollEvent`            | `int button`                                                                     | yes           | 100%     | yes     |
 | `ServerConnectingEvent`       | `String addr`, `int port`                                                        | yes           | 100%     | yes     |
 | `PlayerSpawnEvent`            | `EntityOtherPlayerMP`                                                            | yes           | 100%     | yes     |
-| `BlockSideRenderEvent`        | `Block`                                                                          | yes           | 100%     | yes     |
+| `BlockRenderEvent`            | `Block`                                                                          | yes           | 100%     | yes     |
+| `FluidRenderEvent`            | `Block`                                                                          | yes           | 100%     | yes     |
 | `RenderLivingLabelEvent`      | `Entity`, `String`                                                               | yes           | 100%     | yes     |
 | `CollideEvent`                | `Entity`, `AxisAlignedBB`, `Block`                                               | yes           | 100%     | yes     |
 | `BlockBrightnessRequestEvent` | `Block`                                                                          | no            | 100%     | yes     |
