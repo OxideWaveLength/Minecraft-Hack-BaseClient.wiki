@@ -9,12 +9,12 @@ So, what's the difference between the two "modes"? You may ask. Well, here they 
 
 | Mode 1 (Arrow Keys) | Mode 2 (Mouse and Enter key) | Action |
 | :-----------------: | :--------------------------: | ------ |
-| `Mouse Wheel Click` | `Mouse Wheel Click` | Cycle (or toggle) through the (2) "modes" |
-| `Arrow Up` | `Mouse Wheel Up` | Scroll up in the menu |
-| `Arrow Down` | `Mouse Wheel Down` | Scroll down in the menu |
-| `Arrow Right` | `Mouse Left Click` | Go "forward" |
-| `Arrow Left` | `Mouse Right Click` | Go "backwards"  |
-| `Enter` | `Enter` or `Mouse Button 4` | Toggle a module |
+| <kbd>Mouse Wheel Click</kbd> | <kbd>Mouse Wheel Click</kbd> | Cycle (or toggle) through the (2) "modes" |
+| <kbd>Arrow Up</kbd> | <kbd>Mouse Wheel Up</kbd> | Scroll up in the menu |
+| <kbd>Arrow Down</kbd> | <kbd>Mouse Wheel Down</kbd> | Scroll down in the menu |
+| <kbd>Arrow Right</kbd> | <kbd>Mouse Left Click</kbd> | Go "forward" |
+| <kbd>Arrow Left</kbd> | <kbd>Mouse Right Click</kbd> | Go "backwards"  |
+| <kbd>Enter</kbd> | <kbd>Enter</kbd> or <kbd>Mouse Button 4</kbd> | Toggle a module |
 
 
 ## Style
