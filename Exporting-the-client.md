@@ -70,10 +70,19 @@ This wiki is all about exporting your client and making it possible to launch it
   <img src="https://user-images.githubusercontent.com/60556091/94670361-c091b000-0312-11eb-87fa-c593d59acfcd.png"></img>
 </details>
 
+16. [Copy the assets folder](https://github.com/OxideWaveLength/Minecraft-Hack-BaseClient/wiki/Exporting-the-client#copy-the-assets-folder)
+
 ***
 
 ### IntelliJ Idea
 #### Coming soon
+
+***
+
+### Copy the "assets" folder
+1. Open Vanilla/Optifine's 1.8.8 jar using a program that works with zip files
+2. Open your exported jar using the same program or a similar one
+3. Copy over the "assets" folder from the 1.8.8 jar into your exported client's
 
 ***
 
