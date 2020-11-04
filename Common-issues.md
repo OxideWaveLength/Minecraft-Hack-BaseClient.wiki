@@ -10,7 +10,9 @@ If you are encountering this issue it means you haven't set the working director
 
 ## Unrecognized option: -Xincgc (Eclipse)
 This is caused by a *default* argument that is not supported by the jre you are using.
-### Fix
+It could mean you're using Eclipse's jdk, which is 11 or higher. There are two ways to fix this issue
+The first one requires you to change the used jdk to 8. (Even if you only have Java 8 installed, it doesn't mean that that's what eclipse is going to default to. In fact, newer versions of Eclipse comes with jdk 11 bundled and used by default.)
+### Fix 2
 1. Click on the arrow key next to the "Run" button
 2. Click on "Run Configuration..."
 3. Click on "Arguments"
